@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/c/Users/marcos/Desktop/scantool/css\")",
+      "Bash(mkdir -p \"/c/Users/marcos/Desktop/scantool/js\")",
+      "Bash(mkdir -p \"/c/Users/marcos/Desktop/scantool/assets\")",
+      "Bash(start \"\" \"/c/Users/marcos/Desktop/scantool/index.html\")",
+      "Bash(node --check js/app.js)",
+      "Bash(node --check js/ocr.js)",
+      "Bash(node --check js/charts.js)",
+      "Bash(node --check js/parser.js)",
+      "Bash(pip install:*)",
+      "Bash(python make_logo_transparent.py)",
+      "Bash(python3 -m pip install Pillow -q)",
+      "Bash(python -m pip install Pillow -q)",
+      "Bash(py -m pip install Pillow -q)",
+      "Bash(py -c \"from PIL import Image; print\\(''Pillow OK''\\)\")",
+      "Bash(python3 -c \"from PIL import Image; print\\(''Pillow OK''\\)\")",
+      "Bash(py:*)",
+      "Bash(start \"\" \"C:\\\\Users\\\\marcos\\\\Desktop\\\\scantool\\\\index.html\")",
+      "Bash(node --check \"/c/Users/marcos/Desktop/scantool/js/app.js\")",
+      "Bash(node --check \"/c/Users/marcos/Desktop/scantool/js/parser.js\")"
+    ]
+  }
+}
